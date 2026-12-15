@@ -1,0 +1,12 @@
+timestamp,message
+10:00:01,Server started successfully
+10:00:05,DNS resolution failed
+10:00:10,Firewall blocked outbound traffic
+10:00:15,Connection timeout
+10:00:20,Gateway unreachable
+10:00:25,Server running normally
+10:00:30,DNS resolution failed
+10:00:35,Connection timeout
+10:00:40,Firewall blocked outbound traffic
+10:00:45,Server connection established
+

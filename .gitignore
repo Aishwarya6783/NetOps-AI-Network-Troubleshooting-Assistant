@@ -1,0 +1,20 @@
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Private information
+.env
+.env.*
+
+# Generated vector database
+chroma_db/
+
+# Private network data
+real_network_logs/
+*.pcap
+*.pcapng

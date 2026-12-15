@@ -1,0 +1,108 @@
+
+NETWORK TROUBLESHOOTING KNOWLEDGE BASE
+
+========================================
+1. DNS PROBLEMS
+========================================
+
+Problem:
+DNS resolution failed.
+
+Meaning:
+The system cannot translate a domain name
+into an IP address.
+
+Possible Causes:
+- DNS server is unavailable.
+- Incorrect DNS configuration.
+- DNS service is not responding.
+
+Troubleshooting:
+- Check DNS server IP address.
+- Run nslookup to test DNS resolution.
+- Check DNS server availability.
+- Verify network connectivity.
+
+========================================
+2. FIREWALL PROBLEMS
+========================================
+
+Problem:
+Firewall blocked outbound traffic.
+
+Meaning:
+The firewall is preventing outgoing
+network communication.
+
+Possible Causes:
+- Incorrect firewall rules.
+- Port is blocked.
+- IP address is restricted.
+
+Troubleshooting:
+- Review firewall rules.
+- Check outbound traffic permissions.
+- Verify required ports.
+- Check firewall logs.
+
+========================================
+3. CONNECTION TIMEOUT
+========================================
+
+Problem:
+Connection timeout.
+
+Meaning:
+The system did not receive a response
+within the expected time.
+
+Possible Causes:
+- Server is not responding.
+- Network congestion.
+- Packet loss.
+- Service is unavailable.
+
+Troubleshooting:
+- Check server availability.
+- Test connectivity using ping.
+- Check network latency.
+- Verify the service status.
+
+========================================
+4. GATEWAY PROBLEMS
+========================================
+
+Problem:
+Gateway unreachable.
+
+Meaning:
+The server cannot communicate with
+its configured default gateway.
+
+Possible Causes:
+- Incorrect default gateway.
+- Router is unavailable.
+- Incorrect IP configuration.
+- Routing problem.
+
+Troubleshooting:
+- Check IP configuration.
+- Verify default gateway.
+- Ping the gateway.
+- Check routing configuration.
+
+========================================
+5. GENERAL INTERNET CONNECTIVITY
+========================================
+
+Problem:
+Server cannot access the internet.
+
+Troubleshooting:
+- Check physical network connection.
+- Verify IP address and subnet mask.
+- Check default gateway.
+- Test connectivity to the gateway.
+- Test connectivity to a known external IP.
+- Check DNS resolution.
+- Review firewall rules.
